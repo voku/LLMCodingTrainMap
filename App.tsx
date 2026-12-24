@@ -3,7 +3,8 @@ import TransitMap from './components/TransitMap';
 import ContentDrawer from './components/ContentDrawer';
 import { stations, lines } from './data';
 import { Station, TransitLine } from './types';
-import { Map, Github } from 'lucide-react';
+import { Map } from 'lucide-react';
+import { Github } from './components/BrandIcons';
 
 export default function App() {
   const [selectedStationId, setSelectedStationId] = useState<string | null>(null);
